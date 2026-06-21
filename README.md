@@ -4,3 +4,7 @@
 2. Ladder 2: GROUP BY \& HAVING
 3. Ladder 3: JOINS
 
+
+
+finally!!
+
